@@ -4,7 +4,7 @@ export const portfolioData = {
         title: "Computer Science Student | Intern at LivNSense GreenOps",
         subtitle: "Software Engineer learning AI & Development",
         bio: "Software Engineer passionate about turning ideas into practical solutions, eager to learn new technologies, and driven to contribute to innovative projects. I thrive in dynamic environments where I can apply problem-solving skills and collaborate with others to achieve impactful results.",
-        email: "ankandas580@gmail.com",
+        email: "unsocial-rink-sank@duck.com",
         location: "Kolkata, West Bengal",
         currentLocation: "Bengaluru, Karnataka",
         status: "Learning & Exploring at LivNSense",
